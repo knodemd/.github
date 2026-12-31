@@ -2,7 +2,7 @@
 # The map fails when a repository of the organisation is missing here, so add new ones first.
 #   group:   product, alongside, design or project: the sections of the profile list; product is drawn in indigo
 #   uses:    repositories this one depends on (draws an arrow; the map places it to their right)
-#   planned: the version it arrives in, while it does not exist yet
+#   planned: the version it arrives in, while it is not public yet
 #   icon:    a Knode icon, by its name in map/icons.json (copied from knodemd/brand)
 
 repos:
@@ -20,7 +20,7 @@ repos:
     what: Knode Cloud
     group: product
     uses: [knode]
-    planned: v0.5
+    planned: v0.6
   - name: homebrew-tap
     icon: terminal
     what: brew install
